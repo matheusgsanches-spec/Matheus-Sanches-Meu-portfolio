@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Meu Portfólio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+<h1>Meu Portfólio</h1>
+<nav>
+<ul>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#projetos">Projetos</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+</nav>
+</header>
+
+
+<section id="sobre" class="secao">
+<h2>Sobre Mim</h2>
+<p>Olá! Sou um desenvolvedor front-end júnior criando meu primeiro portfólio profissional.</p>
+</section>
+
+
+<section id="projetos" class="secao">
+<h2>Projetos</h2>
+<div id="lista-projetos"></div>
+<button id="btn-add">Adicionar Projeto</button>
+</section>
+
+
+<section id="contato" class="secao">
+<h2>Contato</h2>
+<form id="form-contato">
+<input type="text" id="nome" placeholder="Seu nome" required />
+<input type="email" id="email" placeholder="Seu email" required />
+<textarea id="mensagem" placeholder="Mensagem" required></textarea>
+<button type="submit">Enviar</button>
+</form>
+<p id="msg-retorno"></p>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
